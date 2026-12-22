@@ -1,0 +1,6 @@
+interface:
+  display_name: "두온 도서정보 작성"
+  short_description: "PDF 원고로 ISBN 신청값과 서점 판매정보 작성"
+  default_prompt: "$book-info 이 폴더의 PDF 원고로 도서정보를 만들어줘"
+policy:
+  allow_implicit_invocation: true

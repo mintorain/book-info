@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.omc/
+_pdf_dump.txt
+publisher.json
