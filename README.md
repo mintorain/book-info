@@ -9,7 +9,6 @@
 | 코덱스 | `git clone https://github.com/mintorain/book-info ~/.agents/skills/book-info` |
 | Claude Code | `git clone https://github.com/mintorain/book-info ~/.claude/skills/book-info` |
 
-- 비공개 저장소라 권한이 있는 GitHub 계정으로 로그인해야 받을 수 있습니다.
 - 파이썬 3.9 이상과 PyMuPDF(`pip install pymupdf`)가 필요합니다.
 - 신청 담당자 정보는 저장소에 없습니다. `references/publisher.example.json` 을 `~/.duon/publisher.json` 으로 복사해 PC마다 한 번 채웁니다.
 - 코덱스 목록에 안 보이면 코덱스를 다시 시작합니다.
